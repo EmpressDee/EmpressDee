@@ -1,12 +1,12 @@
 # Hi, I'm Claudena 👋
 
-I'm a  veterinary technician with a lifelong passion for technology . I recently finished up full-stack software engineering training so I can build the tools my field actually needs.
+I'm a  Junior Software Engineer with a lifelong passion for technology . 
 
 ## 🩺➕💻 My path here
 
-I've always loved technology, and working in clinic gave me a front row seat to how much room there is to improve the software vet teams rely on every day. That's what pushed me to start building it myself.
+I've always loved technology, and working in the veterinary industry for 8 years gave me a front row seat to how much room there is to improve the software vet teams rely on every day. That's what pushed me to start building it myself.
 
-I'm currently wrapping up a full-stack engineering program at Per Scholas  and I'm not leaving the clinic to do it. I plan to keep working as a vet tech alongside my engineering career, so I stay current on the field and keep a first-hand perspective on the problems worth solving.
+I recently graduated from a full-stack engineering program at Per Scholas . My goal is to one day use my in clinic experience to help shape how the software thats used in the veterinary field is developed.
 
 ## 🛠️ What I work with
 
@@ -18,7 +18,8 @@ I'm currently wrapping up a full-stack engineering program at Per Scholas  and I
 
 ## 🐾 What I'm building
 
-I care about software that makes life easier for the people (and animals) who need it most. Starting in August, my capstone project will be a veterinary appointments app — bridging clinic-side workflow needs with clean, modern engineering.
+Paw Suite- Veterinary Practice Management Application
+Brick City Docs - 
 
 Check out some of my recent projects below 👇 
 Capstone : https://github.com/EmpressDee/PawSuite-Veterinary-Appointment-Management-
