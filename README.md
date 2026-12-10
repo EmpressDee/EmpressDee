@@ -19,18 +19,19 @@ I recently graduated from a full-stack engineering program at Per Scholas . My g
 ## 🐾 What I'm building
 
 Paw Suite- Veterinary Practice Management Application
-Brick City Docs - 
+
+Brick City Docs - An application that scans and summarizes notices from landlords for tenants. It flags any possible important iinformation and provides local resource information for legal assistance.
 
 Check out some of my recent projects below 👇 
 Capstone : https://github.com/EmpressDee/PawSuite-Veterinary-Appointment-Management-
+Brick City Doc Check: https://github.com/EmpressDee/Brick-City-Doc-Check.git
 
 ## 🎯 What I'm looking for
 
-I'm actively job-hunting for **entry-level software engineering roles** — especially at companies building for the veterinary or pet-health space. NYC-based, hybrid, or remote all work for me.
+I'm actively job-hunting for **entry-level software engineering roles** — NYC-based, hybrid, or remote all work for me.
 
 ## 📫 Let's connect
 
-*(links coming soon)*
 
 ---
 *Currently leveling up: Tailwind CSS, TypeScript, and building things that matter to me.*
