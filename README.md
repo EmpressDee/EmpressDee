@@ -23,6 +23,8 @@ Paw Suite- Veterinary Practice Management Application
 Brick City Docs - An application that scans and summarizes notices from landlords for tenants. It flags any possible important iinformation and provides local resource information for legal assistance.
 
 Check out some of my recent projects below 👇 
+
+
 Capstone : https://github.com/EmpressDee/PawSuite-Veterinary-Appointment-Management-
 
 
