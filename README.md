@@ -6,7 +6,7 @@ I'm a  Junior Software Engineer with a lifelong passion for technology .
 
 I've always loved technology, and working in the veterinary industry for 8 years gave me a front row seat to how much room there is to improve the software vet teams rely on every day. That's what pushed me to start building it myself.
 
-I recently graduated from a full-stack engineering program at Per Scholas . My goal is to one day use my in clinic experience to help shape how the software thats used in the veterinary field is developed.
+I recently graduated from a full-stack engineering program at Per Scholas . My goal is to one day use my in clinic experience to help shape how the software thats used in the veterinary field is developed by streamline workflow and cut back on medical record input time.
 
 ## 🛠️ What I work with
 
