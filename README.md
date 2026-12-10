@@ -24,6 +24,8 @@ Brick City Docs - An application that scans and summarizes notices from landlord
 
 Check out some of my recent projects below 👇 
 Capstone : https://github.com/EmpressDee/PawSuite-Veterinary-Appointment-Management-
+
+
 Brick City Doc Check: https://github.com/EmpressDee/Brick-City-Doc-Check.git
 
 ## 🎯 What I'm looking for
