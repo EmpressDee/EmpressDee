@@ -32,7 +32,7 @@ Brick City Doc Check: https://github.com/EmpressDee/Brick-City-Doc-Check.git
 
 ## 🎯 What I'm looking for
 
-I'm actively job-hunting for **entry-level software engineering roles** — NYC-based, hybrid, or remote all work for me.
+I'm actively job-hunting for **entry-level software engineering roles or Full stack developer** — NYC-based, hybrid, or remote all work for me.
 
 ## 📫 Let's connect
 
